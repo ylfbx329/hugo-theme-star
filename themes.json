@@ -2,8 +2,8 @@
     {
         "name": "hugo-PaperMod",
         "url": "https://github.com/adityatelange/hugo-PaperMod",
-        "stargazers_count": 14024,
-        "forks_count": 3432,
+        "stargazers_count": 14068,
+        "forks_count": 3423,
         "tags": [
             "blog",
             "dark",
@@ -18,8 +18,8 @@
     {
         "name": "kit",
         "url": "https://github.com/HugoBlox/kit",
-        "stargazers_count": 9780,
-        "forks_count": 2948,
+        "stargazers_count": 9804,
+        "forks_count": 2944,
         "tags": [
             "blog",
             "company",
@@ -35,8 +35,8 @@
     {
         "name": "hugo-theme-stack",
         "url": "https://github.com/CaiJimmy/hugo-theme-stack",
-        "stargazers_count": 6484,
-        "forks_count": 1961,
+        "stargazers_count": 6486,
+        "forks_count": 1967,
         "tags": [
             "blog",
             "dark",
@@ -49,32 +49,32 @@
     {
         "name": "hugo-book",
         "url": "https://github.com/alex-shpak/hugo-book",
-        "stargazers_count": 4097,
-        "forks_count": 1309,
+        "stargazers_count": 4114,
+        "forks_count": 1307,
         "tags": [
             "docs",
             "multilingual",
             "popular"
         ],
-        "updated_at": "2026-10-25"
+        "updated_at": "2026-11-25"
     },
     {
         "name": "LoveIt",
         "url": "https://github.com/dillonzq/LoveIt",
-        "stargazers_count": 3869,
+        "stargazers_count": 3874,
         "forks_count": 1159,
         "tags": [
             "blog",
             "dark",
             "popular"
         ],
-        "updated_at": "2026-10-30"
+        "updated_at": "2026-12-01"
     },
     {
         "name": "hugo-coder",
         "url": "https://github.com/luizdepra/hugo-coder",
-        "stargazers_count": 3115,
-        "forks_count": 1147,
+        "stargazers_count": 3117,
+        "forks_count": 1140,
         "tags": [
             "blog",
             "dark",
@@ -84,21 +84,21 @@
             "personal",
             "popular"
         ],
-        "updated_at": "2026-06-18"
+        "updated_at": "2026-11-15"
     },
     {
         "name": "docsy",
         "url": "https://github.com/docsy/docsy",
-        "stargazers_count": 2976,
-        "forks_count": 984,
+        "stargazers_count": 2981,
+        "forks_count": 982,
         "tags": [],
-        "updated_at": "2026-11-01"
+        "updated_at": "2026-11-30"
     },
     {
         "name": "blowfish",
         "url": "https://github.com/nunocoracao/blowfish",
-        "stargazers_count": 2927,
-        "forks_count": 764,
+        "stargazers_count": 2950,
+        "forks_count": 758,
         "tags": [
             "blog",
             "dark",
@@ -109,13 +109,13 @@
             "tailwind",
             "popular"
         ],
-        "updated_at": "2026-10-28"
+        "updated_at": "2026-11-30"
     },
     {
         "name": "hugo-theme-terminal",
         "url": "https://github.com/panr/hugo-theme-terminal",
-        "stargazers_count": 2816,
-        "forks_count": 869,
+        "stargazers_count": 2836,
+        "forks_count": 864,
         "tags": [
             "blog",
             "dark",
@@ -128,22 +128,10 @@
         "updated_at": "2026-09-21"
     },
     {
-        "name": "hugo-paper",
-        "url": "https://github.com/nanxiaobei/hugo-paper",
-        "stargazers_count": 2417,
-        "forks_count": 539,
-        "tags": [
-            "blog",
-            "light",
-            "popular"
-        ],
-        "updated_at": "2026-10-26"
-    },
-    {
         "name": "hextra",
         "url": "https://github.com/imfing/hextra",
-        "stargazers_count": 2404,
-        "forks_count": 438,
+        "stargazers_count": 2436,
+        "forks_count": 441,
         "tags": [
             "blog",
             "dark",
@@ -152,12 +140,24 @@
             "minimal",
             "popular"
         ],
-        "updated_at": "2026-10-20"
+        "updated_at": "2026-11-21"
+    },
+    {
+        "name": "hugo-paper",
+        "url": "https://github.com/nanxiaobei/hugo-paper",
+        "stargazers_count": 2413,
+        "forks_count": 538,
+        "tags": [
+            "blog",
+            "light",
+            "popular"
+        ],
+        "updated_at": "2026-10-26"
     },
     {
         "name": "doks",
         "url": "https://github.com/thuliteio/doks",
-        "stargazers_count": 2365,
+        "stargazers_count": 2366,
         "forks_count": 376,
         "tags": [
             "blog",
@@ -173,8 +173,8 @@
     {
         "name": "congo",
         "url": "https://github.com/jpanther/congo",
-        "stargazers_count": 1657,
-        "forks_count": 408,
+        "stargazers_count": 1659,
+        "forks_count": 403,
         "tags": [
             "blog",
             "dark",
@@ -190,8 +190,8 @@
     {
         "name": "hugoplate",
         "url": "https://github.com/zeon-studio/hugoplate",
-        "stargazers_count": 1595,
-        "forks_count": 483,
+        "stargazers_count": 1593,
+        "forks_count": 482,
         "tags": [
             "blog",
             "contact",
@@ -205,13 +205,13 @@
             "tailwind",
             "popular"
         ],
-        "updated_at": "2026-10-28"
+        "updated_at": "2026-11-03"
     },
     {
         "name": "hugo-theme-hello-friend-ng",
         "url": "https://github.com/rhazdon/hugo-theme-hello-friend-ng",
-        "stargazers_count": 1551,
-        "forks_count": 794,
+        "stargazers_count": 1550,
+        "forks_count": 791,
         "tags": [
             "blog",
             "dark",
@@ -226,7 +226,7 @@
     {
         "name": "hugo-bearblog",
         "url": "https://github.com/janraasch/hugo-bearblog",
-        "stargazers_count": 1519,
+        "stargazers_count": 1531,
         "forks_count": 338,
         "tags": [
             "blog",
@@ -235,13 +235,13 @@
             "minimal",
             "popular"
         ],
-        "updated_at": "2026-10-07"
+        "updated_at": "2026-11-19"
     },
     {
         "name": "archie",
         "url": "https://github.com/athul/archie",
-        "stargazers_count": 1434,
-        "forks_count": 380,
+        "stargazers_count": 1438,
+        "forks_count": 377,
         "tags": [
             "blog",
             "minimal",
@@ -253,16 +253,16 @@
     {
         "name": "ananke",
         "url": "https://github.com/gohugo-ananke/ananke",
-        "stargazers_count": 1397,
-        "forks_count": 1234,
+        "stargazers_count": 1399,
+        "forks_count": 1225,
         "tags": [],
-        "updated_at": "2026-10-16"
+        "updated_at": "2026-11-28"
     },
     {
         "name": "toha",
         "url": "https://github.com/hugo-themes/toha",
-        "stargazers_count": 1250,
-        "forks_count": 719,
+        "stargazers_count": 1249,
+        "forks_count": 717,
         "tags": [
             "blog",
             "bootstrap",
@@ -272,13 +272,13 @@
             "portfolio",
             "popular"
         ],
-        "updated_at": "2026-10-25"
+        "updated_at": "2026-11-29"
     },
     {
         "name": "beautifulhugo",
         "url": "https://github.com/halogenica/beautifulhugo",
         "stargazers_count": 1237,
-        "forks_count": 635,
+        "forks_count": 632,
         "tags": [
             "blog",
             "bootstrap",
@@ -289,26 +289,26 @@
             "portfolio",
             "popular"
         ],
-        "updated_at": "2026-10-07"
+        "updated_at": "2026-11-20"
     },
     {
         "name": "FixIt",
         "url": "https://github.com/hugo-fixit/FixIt",
-        "stargazers_count": 1122,
-        "forks_count": 136,
+        "stargazers_count": 1129,
+        "forks_count": 141,
         "tags": [
             "blog",
             "dark",
             "light",
             "popular"
         ],
-        "updated_at": "2026-11-01"
+        "updated_at": "2026-12-01"
     },
     {
         "name": "hugo-profile",
         "url": "https://github.com/gurusabarish/hugo-profile",
-        "stargazers_count": 1089,
-        "forks_count": 570,
+        "stargazers_count": 1094,
+        "forks_count": 574,
         "tags": [
             "blog",
             "personal",
@@ -320,8 +320,8 @@
     {
         "name": "hugo-xmin",
         "url": "https://github.com/yihui/hugo-xmin",
-        "stargazers_count": 980,
-        "forks_count": 416,
+        "stargazers_count": 982,
+        "forks_count": 419,
         "tags": [
             "blog",
             "minimal",
@@ -331,34 +331,22 @@
         "updated_at": "2026-06-08"
     },
     {
-        "name": "hugo-theme-jane",
-        "url": "https://github.com/xianmin/hugo-theme-jane",
-        "stargazers_count": 969,
-        "forks_count": 284,
-        "tags": [
-            "blog",
-            "multilingual",
-            "popular"
-        ],
-        "updated_at": "2026-04-01"
-    },
-    {
         "name": "DoIt",
         "url": "https://github.com/HEIGE-PCloud/DoIt",
-        "stargazers_count": 940,
-        "forks_count": 218,
+        "stargazers_count": 942,
+        "forks_count": 219,
         "tags": [
             "blog",
             "dark",
             "popular"
         ],
-        "updated_at": "2026-10-26"
+        "updated_at": "2026-11-30"
     },
     {
         "name": "hugo-universal-theme",
         "url": "https://github.com/devcows/hugo-universal-theme",
-        "stargazers_count": 926,
-        "forks_count": 606,
+        "stargazers_count": 927,
+        "forks_count": 601,
         "tags": [
             "blog",
             "company",
@@ -371,7 +359,7 @@
     {
         "name": "hugo-theme-cleanwhite",
         "url": "https://github.com/zhaohuabing/hugo-theme-cleanwhite",
-        "stargazers_count": 827,
+        "stargazers_count": 828,
         "forks_count": 371,
         "tags": [
             "blog",
@@ -384,8 +372,8 @@
     {
         "name": "hugo-blog-awesome",
         "url": "https://github.com/hugo-sid/hugo-blog-awesome",
-        "stargazers_count": 811,
-        "forks_count": 251,
+        "stargazers_count": 814,
+        "forks_count": 250,
         "tags": [
             "blog",
             "dark",
@@ -394,7 +382,7 @@
             "multilingual",
             "popular"
         ],
-        "updated_at": "2026-10-28"
+        "updated_at": "2026-11-25"
     },
     {
         "name": "docuapi",
@@ -413,7 +401,7 @@
         "name": "hugo-theme-gallery",
         "url": "https://github.com/nicokaiser/hugo-theme-gallery",
         "stargazers_count": 762,
-        "forks_count": 237,
+        "forks_count": 238,
         "tags": [
             "dark",
             "gallery",
@@ -423,18 +411,20 @@
         "updated_at": "2026-05-28"
     },
     {
-        "name": "reveal-hugo",
-        "url": "https://github.com/joshed-io/reveal-hugo",
-        "stargazers_count": 747,
-        "forks_count": 145,
-        "tags": [],
-        "updated_at": "2026-05-19"
+        "name": "github-style",
+        "url": "https://github.com/MeiK2333/github-style",
+        "stargazers_count": 750,
+        "forks_count": 221,
+        "tags": [
+            "blog"
+        ],
+        "updated_at": "2026-03-28"
     },
     {
         "name": "anatole",
         "url": "https://github.com/lxndrblz/anatole",
-        "stargazers_count": 746,
-        "forks_count": 381,
+        "stargazers_count": 747,
+        "forks_count": 380,
         "tags": [
             "blog",
             "dark",
@@ -444,19 +434,17 @@
         "updated_at": "2026-10-30"
     },
     {
-        "name": "github-style",
-        "url": "https://github.com/MeiK2333/github-style",
-        "stargazers_count": 746,
-        "forks_count": 221,
-        "tags": [
-            "blog"
-        ],
-        "updated_at": "2026-03-28"
+        "name": "reveal-hugo",
+        "url": "https://github.com/joshed-io/reveal-hugo",
+        "stargazers_count": 745,
+        "forks_count": 144,
+        "tags": [],
+        "updated_at": "2026-05-19"
     },
     {
         "name": "hugo-theme-introduction",
         "url": "https://github.com/victoriadrake/hugo-theme-introduction",
-        "stargazers_count": 722,
+        "stargazers_count": 723,
         "forks_count": 265,
         "tags": [
             "blog",
@@ -468,13 +456,13 @@
             "multilingual",
             "personal"
         ],
-        "updated_at": "2026-10-16"
+        "updated_at": "2026-11-17"
     },
     {
         "name": "lotusdocs",
         "url": "https://github.com/colinwilson/lotusdocs",
-        "stargazers_count": 696,
-        "forks_count": 137,
+        "stargazers_count": 699,
+        "forks_count": 138,
         "tags": [
             "bootstrap",
             "dark",
@@ -488,8 +476,8 @@
     {
         "name": "hugo-theme-console",
         "url": "https://github.com/mrmierzejewski/hugo-theme-console",
-        "stargazers_count": 678,
-        "forks_count": 179,
+        "stargazers_count": 679,
+        "forks_count": 180,
         "tags": [
             "blog",
             "gallery",
@@ -504,7 +492,7 @@
         "name": "hugo-theme-diary",
         "url": "https://github.com/AmazingRise/hugo-theme-diary",
         "stargazers_count": 670,
-        "forks_count": 230,
+        "forks_count": 228,
         "tags": [
             "blog"
         ],
@@ -532,18 +520,18 @@
     {
         "name": "risotto",
         "url": "https://github.com/joeroe/risotto",
-        "stargazers_count": 624,
-        "forks_count": 131,
+        "stargazers_count": 622,
+        "forks_count": 132,
         "tags": [
             "dark mode",
             "minimal"
         ],
-        "updated_at": "2026-08-12"
+        "updated_at": "2026-11-25"
     },
     {
         "name": "hugo-theme-relearn",
         "url": "https://github.com/McShelby/hugo-theme-relearn",
-        "stargazers_count": 611,
+        "stargazers_count": 608,
         "forks_count": 233,
         "tags": [
             "dark",
@@ -552,12 +540,12 @@
             "light",
             "multilingual"
         ],
-        "updated_at": "2026-10-31"
+        "updated_at": "2026-12-01"
     },
     {
         "name": "hugo-theme-dream",
         "url": "https://github.com/g1eny0ung/hugo-theme-dream",
-        "stargazers_count": 588,
+        "stargazers_count": 590,
         "forks_count": 195,
         "tags": [
             "blog",
@@ -565,21 +553,21 @@
             "light",
             "personal"
         ],
-        "updated_at": "2026-10-17"
+        "updated_at": "2026-11-26"
     },
     {
         "name": "hugo-theme-yinyang",
         "url": "https://github.com/joway/hugo-theme-yinyang",
-        "stargazers_count": 559,
-        "forks_count": 164,
+        "stargazers_count": 560,
+        "forks_count": 163,
         "tags": [],
         "updated_at": "2026-09-12"
     },
     {
         "name": "hugo-theme-bootstrap",
         "url": "https://github.com/razonyang/hugo-theme-bootstrap",
-        "stargazers_count": 554,
-        "forks_count": 176,
+        "stargazers_count": 555,
+        "forks_count": 174,
         "tags": [
             "archive",
             "blog",
@@ -594,41 +582,41 @@
         "updated_at": "2025-12-27"
     },
     {
+        "name": "gokarna-hugo",
+        "url": "https://github.com/gokarna-theme/gokarna-hugo",
+        "stargazers_count": 548,
+        "forks_count": 172,
+        "tags": [],
+        "updated_at": "2026-11-20"
+    },
+    {
         "name": "hugo-geekdoc",
         "url": "https://github.com/thegeeklab/hugo-geekdoc",
         "stargazers_count": 545,
-        "forks_count": 319,
+        "forks_count": 317,
         "tags": [
             "docs"
         ],
-        "updated_at": "2026-10-30"
-    },
-    {
-        "name": "gokarna-hugo",
-        "url": "https://github.com/gokarna-theme/gokarna-hugo",
-        "stargazers_count": 544,
-        "forks_count": 173,
-        "tags": [],
-        "updated_at": "2026-10-05"
+        "updated_at": "2026-11-30"
     },
     {
         "name": "hugo-theme-sam",
         "url": "https://github.com/victoriadrake/hugo-theme-sam",
-        "stargazers_count": 424,
-        "forks_count": 176,
+        "stargazers_count": 423,
+        "forks_count": 177,
         "tags": [
             "blog",
             "gallery",
             "minimal",
             "portfolio"
         ],
-        "updated_at": "2026-10-16"
+        "updated_at": "2026-11-17"
     },
     {
         "name": "tailbliss",
         "url": "https://github.com/nusserstudios/tailbliss",
-        "stargazers_count": 416,
-        "forks_count": 173,
+        "stargazers_count": 418,
+        "forks_count": 174,
         "tags": [
             "blog",
             "company",
@@ -640,12 +628,12 @@
             "portfolio",
             "tailwind"
         ],
-        "updated_at": "2026-10-25"
+        "updated_at": "2026-11-29"
     },
     {
         "name": "bilberry-hugo-theme",
         "url": "https://github.com/Lednerb/bilberry-hugo-theme",
-        "stargazers_count": 390,
+        "stargazers_count": 389,
         "forks_count": 150,
         "tags": [
             "blog",
@@ -658,8 +646,8 @@
     {
         "name": "hugo-theme-reimu",
         "url": "https://github.com/D-Sketon/hugo-theme-reimu",
-        "stargazers_count": 384,
-        "forks_count": 65,
+        "stargazers_count": 386,
+        "forks_count": 67,
         "tags": [
             "blog",
             "dark",
@@ -670,19 +658,19 @@
     {
         "name": "hugo-theme-zen",
         "url": "https://github.com/frjo/hugo-theme-zen",
-        "stargazers_count": 359,
-        "forks_count": 86,
+        "stargazers_count": 358,
+        "forks_count": 85,
         "tags": [
             "blog",
             "multilingual",
             "podcast"
         ],
-        "updated_at": "2026-10-17"
+        "updated_at": "2026-11-05"
     },
     {
         "name": "compose",
         "url": "https://github.com/onweru/compose",
-        "stargazers_count": 340,
+        "stargazers_count": 339,
         "forks_count": 106,
         "tags": [
             "blog",
@@ -690,20 +678,20 @@
             "dark mode",
             "docs"
         ],
-        "updated_at": "2026-08-31"
+        "updated_at": "2026-11-23"
     },
     {
         "name": "hugo-scroll",
         "url": "https://github.com/zjedi/hugo-scroll",
         "stargazers_count": 338,
-        "forks_count": 230,
+        "forks_count": 229,
         "tags": [],
-        "updated_at": "2026-10-13"
+        "updated_at": "2026-11-20"
     },
     {
         "name": "newsroom",
         "url": "https://github.com/onweru/newsroom",
-        "stargazers_count": 327,
+        "stargazers_count": 328,
         "forks_count": 120,
         "tags": [
             "blog",
@@ -713,9 +701,23 @@
         "updated_at": "2026-09-02"
     },
     {
+        "name": "hugo-bearcub",
+        "url": "https://github.com/clente/hugo-bearcub",
+        "stargazers_count": 322,
+        "forks_count": 95,
+        "tags": [
+            "blog",
+            "dark",
+            "minimal",
+            "multilingual",
+            "personal"
+        ],
+        "updated_at": "2025-08-22"
+    },
+    {
         "name": "paige",
         "url": "https://github.com/willfaught/paige",
-        "stargazers_count": 321,
+        "stargazers_count": 322,
         "forks_count": 79,
         "tags": [
             "archive",
@@ -736,26 +738,28 @@
             "podcast",
             "portfolio"
         ],
-        "updated_at": "2026-10-30"
+        "updated_at": "2026-11-09"
     },
     {
-        "name": "hugo-bearcub",
-        "url": "https://github.com/clente/hugo-bearcub",
+        "name": "raditian-free-hugo-theme",
+        "url": "https://github.com/radity/raditian-free-hugo-theme",
         "stargazers_count": 319,
-        "forks_count": 94,
+        "forks_count": 158,
         "tags": [
-            "blog",
-            "dark",
+            "bootstrap",
+            "contact",
+            "landing",
+            "light",
             "minimal",
-            "multilingual",
-            "personal"
+            "personal",
+            "portfolio"
         ],
-        "updated_at": "2025-08-22"
+        "updated_at": "2026-11-10"
     },
     {
         "name": "hugo-resume",
         "url": "https://github.com/eddiewebb/hugo-resume",
-        "stargazers_count": 310,
+        "stargazers_count": 311,
         "forks_count": 260,
         "tags": [
             "portfolio"
@@ -763,9 +767,20 @@
         "updated_at": "2026-09-03"
     },
     {
+        "name": "KeepIt",
+        "url": "https://github.com/Fastbyte01/KeepIt",
+        "stargazers_count": 309,
+        "forks_count": 116,
+        "tags": [
+            "blog",
+            "dark"
+        ],
+        "updated_at": "2025-06-27"
+    },
+    {
         "name": "etch",
         "url": "https://github.com/LukasJoswiak/etch",
-        "stargazers_count": 309,
+        "stargazers_count": 308,
         "forks_count": 164,
         "tags": [
             "blog",
@@ -773,17 +788,6 @@
             "minimal"
         ],
         "updated_at": "2026-05-08"
-    },
-    {
-        "name": "KeepIt",
-        "url": "https://github.com/Fastbyte01/KeepIt",
-        "stargazers_count": 308,
-        "forks_count": 117,
-        "tags": [
-            "blog",
-            "dark"
-        ],
-        "updated_at": "2025-06-27"
     },
     {
         "name": "hugo-theme-next",
@@ -803,7 +807,7 @@
         "name": "hugo-goa",
         "url": "https://github.com/shenoydotme/hugo-goa",
         "stargazers_count": 268,
-        "forks_count": 137,
+        "forks_count": 136,
         "tags": [],
         "updated_at": "2026-01-18"
     },
@@ -830,13 +834,13 @@
             "minimal",
             "personal"
         ],
-        "updated_at": "2026-10-27"
+        "updated_at": "2026-11-29"
     },
     {
         "name": "hugo-theme-monochrome",
         "url": "https://github.com/kaiiiz/hugo-theme-monochrome",
-        "stargazers_count": 240,
-        "forks_count": 74,
+        "stargazers_count": 241,
+        "forks_count": 72,
         "tags": [
             "blog",
             "dark",
@@ -848,12 +852,27 @@
     {
         "name": "hugo-theme-techdoc",
         "url": "https://github.com/thingsym/hugo-theme-techdoc",
-        "stargazers_count": 234,
+        "stargazers_count": 233,
         "forks_count": 155,
         "tags": [
             "docs"
         ],
         "updated_at": "2026-03-12"
+    },
+    {
+        "name": "roxo-hugo",
+        "url": "https://github.com/sitepins/roxo-hugo",
+        "stargazers_count": 232,
+        "forks_count": 218,
+        "tags": [
+            "agency",
+            "company",
+            "contact",
+            "landing",
+            "portfolio",
+            "tailwind"
+        ],
+        "updated_at": "2026-05-21"
     },
     {
         "name": "hugo-narrow",
@@ -867,38 +886,13 @@
             "portfolio",
             "tailwind"
         ],
-        "updated_at": "2026-10-27"
-    },
-    {
-        "name": "roxo-hugo",
-        "url": "https://github.com/sitepins/roxo-hugo",
-        "stargazers_count": 231,
-        "forks_count": 218,
-        "tags": [
-            "agency",
-            "company",
-            "contact",
-            "landing",
-            "portfolio",
-            "tailwind"
-        ],
-        "updated_at": "2026-05-21"
-    },
-    {
-        "name": "almeida-cv",
-        "url": "https://github.com/ineesalmeida/almeida-cv",
-        "stargazers_count": 227,
-        "forks_count": 114,
-        "tags": [
-            "minimal"
-        ],
-        "updated_at": "2026-02-23"
+        "updated_at": "2026-11-08"
     },
     {
         "name": "adritian-free-hugo-theme",
         "url": "https://github.com/zetxek/adritian-free-hugo-theme",
-        "stargazers_count": 225,
-        "forks_count": 123,
+        "stargazers_count": 227,
+        "forks_count": 125,
         "tags": [
             "archive",
             "blog",
@@ -913,13 +907,23 @@
             "portfolio",
             "sass"
         ],
-        "updated_at": "2026-10-30"
+        "updated_at": "2026-11-27"
+    },
+    {
+        "name": "almeida-cv",
+        "url": "https://github.com/ineesalmeida/almeida-cv",
+        "stargazers_count": 227,
+        "forks_count": 114,
+        "tags": [
+            "minimal"
+        ],
+        "updated_at": "2026-02-23"
     },
     {
         "name": "hugo-theme-terminalcv",
         "url": "https://github.com/coolapso/hugo-theme-terminalcv",
         "stargazers_count": 219,
-        "forks_count": 41,
+        "forks_count": 40,
         "tags": [
             "personal"
         ],
@@ -928,7 +932,7 @@
     {
         "name": "gallerydeluxe",
         "url": "https://github.com/bep/gallerydeluxe",
-        "stargazers_count": 218,
+        "stargazers_count": 215,
         "forks_count": 41,
         "tags": [
             "gallery",
@@ -939,14 +943,28 @@
     {
         "name": "bridget",
         "url": "https://github.com/Sped0n/bridget",
-        "stargazers_count": 205,
+        "stargazers_count": 206,
         "forks_count": 38,
         "tags": [
             "gallery",
             "minimal",
             "portfolio"
         ],
-        "updated_at": "2026-10-26"
+        "updated_at": "2026-11-30"
+    },
+    {
+        "name": "oink",
+        "url": "https://github.com/pgsty/oink",
+        "stargazers_count": 205,
+        "forks_count": 21,
+        "tags": [
+            "blog",
+            "book",
+            "docs",
+            "gallery",
+            "multilingual"
+        ],
+        "updated_at": "2026-12-01"
     },
     {
         "name": "Lowkey-Hugo-Theme",
@@ -966,8 +984,8 @@
     {
         "name": "hugo-theme-documentation",
         "url": "https://github.com/HugoBlox/hugo-theme-documentation",
-        "stargazers_count": 202,
-        "forks_count": 100,
+        "stargazers_count": 201,
+        "forks_count": 98,
         "tags": [
             "blog",
             "company",
@@ -998,7 +1016,7 @@
     {
         "name": "hugo-theme-re-terminal",
         "url": "https://github.com/mirus-ua/hugo-theme-re-terminal",
-        "stargazers_count": 196,
+        "stargazers_count": 199,
         "forks_count": 34,
         "tags": [
             "blog",
@@ -1013,7 +1031,7 @@
     {
         "name": "hinode",
         "url": "https://github.com/gethinode/hinode",
-        "stargazers_count": 192,
+        "stargazers_count": 193,
         "forks_count": 63,
         "tags": [
             "blog",
@@ -1021,7 +1039,7 @@
             "docs",
             "minimal"
         ],
-        "updated_at": "2026-10-31"
+        "updated_at": "2026-12-01"
     },
     {
         "name": "ghostwriter",
@@ -1037,19 +1055,19 @@
     {
         "name": "FeelIt",
         "url": "https://github.com/khusika/FeelIt",
-        "stargazers_count": 180,
-        "forks_count": 61,
+        "stargazers_count": 179,
+        "forks_count": 60,
         "tags": [
             "blog",
             "dark",
             "light"
         ],
-        "updated_at": "2026-06-25"
+        "updated_at": "2026-11-17"
     },
     {
         "name": "hugo-theme-moments",
         "url": "https://github.com/FarseaSH/hugo-theme-moments",
-        "stargazers_count": 180,
+        "stargazers_count": 179,
         "forks_count": 30,
         "tags": [
             "blog",
@@ -1061,14 +1079,14 @@
         "name": "hugo-bootstrap-theme",
         "url": "https://github.com/filipecarneiro/hugo-bootstrap-theme",
         "stargazers_count": 173,
-        "forks_count": 34,
+        "forks_count": 35,
         "tags": [
             "blog",
             "bootstrap",
             "landing",
             "minimal"
         ],
-        "updated_at": "2026-09-12"
+        "updated_at": "2026-12-01"
     },
     {
         "name": "tella",
@@ -1084,20 +1102,10 @@
         "updated_at": "2026-05-13"
     },
     {
-        "name": "hugo-theme-massively",
-        "url": "https://github.com/curtiscde/hugo-theme-massively",
-        "stargazers_count": 168,
-        "forks_count": 137,
-        "tags": [
-            "blog"
-        ],
-        "updated_at": "2026-10-30"
-    },
-    {
         "name": "hugo-theme-tailwind",
         "url": "https://github.com/tomowang/hugo-theme-tailwind",
-        "stargazers_count": 168,
-        "forks_count": 63,
+        "stargazers_count": 169,
+        "forks_count": 62,
         "tags": [
             "blog",
             "dark",
@@ -1108,10 +1116,20 @@
         "updated_at": "2026-10-21"
     },
     {
+        "name": "hugo-theme-massively",
+        "url": "https://github.com/curtiscde/hugo-theme-massively",
+        "stargazers_count": 168,
+        "forks_count": 136,
+        "tags": [
+            "blog"
+        ],
+        "updated_at": "2026-11-05"
+    },
+    {
         "name": "hermit-V2",
         "url": "https://github.com/1bl4z3r/hermit-V2",
-        "stargazers_count": 167,
-        "forks_count": 69,
+        "stargazers_count": 166,
+        "forks_count": 72,
         "tags": [
             "blog",
             "dark",
@@ -1138,24 +1156,21 @@
         "updated_at": "2026-05-12"
     },
     {
-        "name": "oink",
-        "url": "https://github.com/pgsty/oink",
-        "stargazers_count": 144,
-        "forks_count": 17,
+        "name": "whiteplain",
+        "url": "https://github.com/taikii/whiteplain",
+        "stargazers_count": 147,
+        "forks_count": 46,
         "tags": [
             "blog",
-            "book",
-            "docs",
-            "gallery",
-            "multilingual"
+            "light"
         ],
-        "updated_at": "2026-10-26"
+        "updated_at": "2026-11-04"
     },
     {
         "name": "hugo-theme-nightfall",
         "url": "https://github.com/lordmathis/hugo-theme-nightfall",
-        "stargazers_count": 143,
-        "forks_count": 63,
+        "stargazers_count": 145,
+        "forks_count": 62,
         "tags": [
             "blog",
             "dark",
@@ -1169,7 +1184,7 @@
         "name": "hugo-brewm",
         "url": "https://github.com/foxihd/hugo-brewm",
         "stargazers_count": 142,
-        "forks_count": 37,
+        "forks_count": 38,
         "tags": [
             "archive",
             "blog",
@@ -1180,13 +1195,25 @@
             "multilingual",
             "personal"
         ],
-        "updated_at": "2026-10-30"
+        "updated_at": "2026-11-10"
+    },
+    {
+        "name": "hugo-texify3",
+        "url": "https://github.com/michaelneuper/hugo-texify3",
+        "stargazers_count": 139,
+        "forks_count": 43,
+        "tags": [
+            "blog",
+            "light",
+            "minimal"
+        ],
+        "updated_at": "2026-11-06"
     },
     {
         "name": "hugo-theme-nix",
         "url": "https://github.com/lordmathis/hugo-theme-nix",
         "stargazers_count": 139,
-        "forks_count": 96,
+        "forks_count": 95,
         "tags": [
             "blog",
             "minimal",
@@ -1195,21 +1222,9 @@
         "updated_at": "2025-08-25"
     },
     {
-        "name": "hugo-texify3",
-        "url": "https://github.com/michaelneuper/hugo-texify3",
-        "stargazers_count": 138,
-        "forks_count": 43,
-        "tags": [
-            "blog",
-            "light",
-            "minimal"
-        ],
-        "updated_at": "2026-05-16"
-    },
-    {
         "name": "lightbi-hugo",
         "url": "https://github.com/binokochumolvarghese/lightbi-hugo",
-        "stargazers_count": 137,
+        "stargazers_count": 139,
         "forks_count": 60,
         "tags": [
             "blog",
@@ -1228,7 +1243,7 @@
     {
         "name": "HugoTeX",
         "url": "https://github.com/hugotex-dev/HugoTeX",
-        "stargazers_count": 133,
+        "stargazers_count": 134,
         "forks_count": 35,
         "tags": [
             "blog",
@@ -1242,7 +1257,7 @@
         "name": "pehtheme-hugo",
         "url": "https://github.com/fauzanmy/pehtheme-hugo",
         "stargazers_count": 125,
-        "forks_count": 60,
+        "forks_count": 61,
         "tags": [
             "blog",
             "light",
@@ -1278,7 +1293,7 @@
     {
         "name": "hugo-flex",
         "url": "https://github.com/ldeso/hugo-flex",
-        "stargazers_count": 121,
+        "stargazers_count": 120,
         "forks_count": 54,
         "tags": [
             "blog",
@@ -1289,9 +1304,24 @@
         "updated_at": "2026-05-25"
     },
     {
+        "name": "hugo-theme-anubis2",
+        "url": "https://github.com/hugo-theme-anubis2/hugo-theme-anubis2",
+        "stargazers_count": 117,
+        "forks_count": 25,
+        "tags": [
+            "blog",
+            "dark",
+            "light",
+            "minimal",
+            "multilingual",
+            "personal"
+        ],
+        "updated_at": "2026-10-14"
+    },
+    {
         "name": "hugo-xmag",
         "url": "https://github.com/yihui/hugo-xmag",
-        "stargazers_count": 117,
+        "stargazers_count": 116,
         "forks_count": 50,
         "tags": [
             "blog",
@@ -1309,78 +1339,9 @@
         "updated_at": "2026-04-09"
     },
     {
-        "name": "hugo-theme-anubis2",
-        "url": "https://github.com/hugo-theme-anubis2/hugo-theme-anubis2",
-        "stargazers_count": 115,
-        "forks_count": 25,
-        "tags": [
-            "blog",
-            "dark",
-            "light",
-            "minimal",
-            "multilingual",
-            "personal"
-        ],
-        "updated_at": "2026-10-14"
-    },
-    {
-        "name": "hugo-geekblog",
-        "url": "https://github.com/thegeeklab/hugo-geekblog",
-        "stargazers_count": 110,
-        "forks_count": 42,
-        "tags": [
-            "blog"
-        ],
-        "updated_at": "2026-10-28"
-    },
-    {
-        "name": "neofeed-theme",
-        "url": "https://github.com/victoriadrake/neofeed-theme",
-        "stargazers_count": 110,
-        "forks_count": 37,
-        "tags": [
-            "dark",
-            "dark mode",
-            "light",
-            "personal"
-        ],
-        "updated_at": "2026-06-20"
-    },
-    {
-        "name": "shibui",
-        "url": "https://github.com/ntk148v/shibui",
-        "stargazers_count": 109,
-        "forks_count": 32,
-        "tags": [
-            "blog",
-            "minimal"
-        ],
-        "updated_at": "2026-09-24"
-    },
-    {
-        "name": "autophugo",
-        "url": "https://github.com/kc0bfv/autophugo",
-        "stargazers_count": 104,
-        "forks_count": 58,
-        "tags": [],
-        "updated_at": "2026-09-06"
-    },
-    {
-        "name": "hugo-simple",
-        "url": "https://github.com/maolonglong/hugo-simple",
-        "stargazers_count": 104,
-        "forks_count": 32,
-        "tags": [
-            "blog",
-            "dark mode",
-            "minimal"
-        ],
-        "updated_at": "2026-10-15"
-    },
-    {
         "name": "hugo-solitude",
         "url": "https://github.com/everfu/hugo-solitude",
-        "stargazers_count": 101,
+        "stargazers_count": 113,
         "forks_count": 1,
         "tags": [
             "blog",
@@ -1393,9 +1354,77 @@
         "updated_at": "2026-10-06"
     },
     {
+        "name": "neofeed-theme",
+        "url": "https://github.com/victoriadrake/neofeed-theme",
+        "stargazers_count": 111,
+        "forks_count": 38,
+        "tags": [
+            "dark",
+            "dark mode",
+            "light",
+            "personal"
+        ],
+        "updated_at": "2026-06-20"
+    },
+    {
+        "name": "hugo-geekblog",
+        "url": "https://github.com/thegeeklab/hugo-geekblog",
+        "stargazers_count": 110,
+        "forks_count": 42,
+        "tags": [
+            "blog"
+        ],
+        "updated_at": "2026-11-30"
+    },
+    {
+        "name": "shibui",
+        "url": "https://github.com/ntk148v/shibui",
+        "stargazers_count": 110,
+        "forks_count": 32,
+        "tags": [
+            "blog",
+            "minimal"
+        ],
+        "updated_at": "2026-11-17"
+    },
+    {
+        "name": "hugo-simple",
+        "url": "https://github.com/maolonglong/hugo-simple",
+        "stargazers_count": 104,
+        "forks_count": 31,
+        "tags": [
+            "blog",
+            "dark mode",
+            "minimal"
+        ],
+        "updated_at": "2026-11-24"
+    },
+    {
+        "name": "autophugo",
+        "url": "https://github.com/kc0bfv/autophugo",
+        "stargazers_count": 103,
+        "forks_count": 57,
+        "tags": [],
+        "updated_at": "2026-09-06"
+    },
+    {
+        "name": "hugo-bearneo",
+        "url": "https://github.com/rokcso/hugo-bearneo",
+        "stargazers_count": 103,
+        "forks_count": 11,
+        "tags": [
+            "blog",
+            "dark mode",
+            "light",
+            "minimal",
+            "personal"
+        ],
+        "updated_at": "2026-10-23"
+    },
+    {
         "name": "hugo-noir",
         "url": "https://github.com/prxshetty/hugo-noir",
-        "stargazers_count": 98,
+        "stargazers_count": 100,
         "forks_count": 35,
         "tags": [
             "blog",
@@ -1408,23 +1437,9 @@
         "updated_at": "2026-09-06"
     },
     {
-        "name": "hugo-bearneo",
-        "url": "https://github.com/rokcso/hugo-bearneo",
-        "stargazers_count": 97,
-        "forks_count": 9,
-        "tags": [
-            "blog",
-            "dark mode",
-            "light",
-            "minimal",
-            "personal"
-        ],
-        "updated_at": "2026-10-23"
-    },
-    {
         "name": "gohugo-theme-ed",
         "url": "https://github.com/sergeyklay/gohugo-theme-ed",
-        "stargazers_count": 96,
+        "stargazers_count": 98,
         "forks_count": 18,
         "tags": [
             "blog",
@@ -1432,12 +1447,12 @@
             "minimal",
             "multilingual"
         ],
-        "updated_at": "2026-10-30"
+        "updated_at": "2026-11-24"
     },
     {
         "name": "hugo-dead-simple",
         "url": "https://github.com/barklan/hugo-dead-simple",
-        "stargazers_count": 96,
+        "stargazers_count": 97,
         "forks_count": 28,
         "tags": [
             "blog",
@@ -1449,17 +1464,9 @@
         "updated_at": "2025-10-22"
     },
     {
-        "name": "hugo-split-theme",
-        "url": "https://github.com/escalate/hugo-split-theme",
-        "stargazers_count": 95,
-        "forks_count": 97,
-        "tags": [],
-        "updated_at": "2025-08-22"
-    },
-    {
         "name": "E25DX",
         "url": "https://github.com/dumindu/E25DX",
-        "stargazers_count": 94,
+        "stargazers_count": 96,
         "forks_count": 5,
         "tags": [
             "blog",
@@ -1468,7 +1475,15 @@
             "light",
             "minimal"
         ],
-        "updated_at": "2026-10-27"
+        "updated_at": "2026-11-28"
+    },
+    {
+        "name": "hugo-split-theme",
+        "url": "https://github.com/escalate/hugo-split-theme",
+        "stargazers_count": 95,
+        "forks_count": 96,
+        "tags": [],
+        "updated_at": "2025-08-22"
     },
     {
         "name": "henry-hugo",
@@ -1476,13 +1491,13 @@
         "stargazers_count": 90,
         "forks_count": 9,
         "tags": [],
-        "updated_at": "2026-09-06"
+        "updated_at": "2026-12-01"
     },
     {
         "name": "neopost",
         "url": "https://github.com/salatine/neopost",
-        "stargazers_count": 86,
-        "forks_count": 12,
+        "stargazers_count": 90,
+        "forks_count": 13,
         "tags": [
             "blog",
             "dark",
@@ -1520,7 +1535,7 @@
     {
         "name": "dot-org-hugo-theme",
         "url": "https://github.com/cncf/dot-org-hugo-theme",
-        "stargazers_count": 82,
+        "stargazers_count": 81,
         "forks_count": 34,
         "tags": [
             "archive",
@@ -1535,12 +1550,12 @@
         "name": "alpha-church",
         "url": "https://github.com/funkydan2/alpha-church",
         "stargazers_count": 78,
-        "forks_count": 63,
+        "forks_count": 64,
         "tags": [
             "church",
             "podcast"
         ],
-        "updated_at": "2026-10-31"
+        "updated_at": "2026-11-27"
     },
     {
         "name": "hugo-developer-portfolio",
@@ -1564,12 +1579,12 @@
             "personal",
             "portfolio"
         ],
-        "updated_at": "2026-11-01"
+        "updated_at": "2026-12-01"
     },
     {
         "name": "hugo-product-launch",
         "url": "https://github.com/janraasch/hugo-product-launch",
-        "stargazers_count": 76,
+        "stargazers_count": 75,
         "forks_count": 33,
         "tags": [
             "bootstrap",
@@ -1583,23 +1598,13 @@
             "newsletter",
             "tailwind"
         ],
-        "updated_at": "2026-10-13"
-    },
-    {
-        "name": "maverick",
-        "url": "https://github.com/canhtran/maverick",
-        "stargazers_count": 73,
-        "forks_count": 40,
-        "tags": [
-            "blog"
-        ],
-        "updated_at": "2026-10-15"
+        "updated_at": "2026-11-19"
     },
     {
         "name": "bootstrap-bp-hugo-startpage",
         "url": "https://github.com/spech66/bootstrap-bp-hugo-startpage",
-        "stargazers_count": 71,
-        "forks_count": 36,
+        "stargazers_count": 73,
+        "forks_count": 35,
         "tags": [
             "landing",
             "light",
@@ -1610,7 +1615,7 @@
     {
         "name": "digio-theme",
         "url": "https://github.com/danapixels/digio-theme",
-        "stargazers_count": 71,
+        "stargazers_count": 73,
         "forks_count": 12,
         "tags": [
             "blog",
@@ -1620,10 +1625,31 @@
         "updated_at": "2026-06-28"
     },
     {
+        "name": "hugo-kiera",
+        "url": "https://github.com/funkydan2/hugo-kiera",
+        "stargazers_count": 73,
+        "forks_count": 52,
+        "tags": [
+            "blog",
+            "minimal"
+        ],
+        "updated_at": "2026-11-15"
+    },
+    {
+        "name": "maverick",
+        "url": "https://github.com/canhtran/maverick",
+        "stargazers_count": 72,
+        "forks_count": 41,
+        "tags": [
+            "blog"
+        ],
+        "updated_at": "2026-11-11"
+    },
+    {
         "name": "aafu",
         "url": "https://github.com/darshanbaral/aafu",
-        "stargazers_count": 69,
-        "forks_count": 75,
+        "stargazers_count": 70,
+        "forks_count": 74,
         "tags": [
             "blog",
             "portfolio",
@@ -1653,6 +1679,29 @@
         "updated_at": "2026-05-11"
     },
     {
+        "name": "rusty-typewriter",
+        "url": "https://github.com/math-queiroz/rusty-typewriter",
+        "stargazers_count": 67,
+        "forks_count": 14,
+        "tags": [
+            "blog",
+            "minimal"
+        ],
+        "updated_at": "2026-10-28"
+    },
+    {
+        "name": "not-much",
+        "url": "https://github.com/imgios/not-much",
+        "stargazers_count": 66,
+        "forks_count": 21,
+        "tags": [
+            "blog",
+            "dark",
+            "minimal"
+        ],
+        "updated_at": "2026-10-03"
+    },
+    {
         "name": "compost",
         "url": "https://github.com/canstand/compost",
         "stargazers_count": 65,
@@ -1669,29 +1718,6 @@
         "updated_at": "2026-09-15"
     },
     {
-        "name": "rusty-typewriter",
-        "url": "https://github.com/math-queiroz/rusty-typewriter",
-        "stargazers_count": 65,
-        "forks_count": 14,
-        "tags": [
-            "blog",
-            "minimal"
-        ],
-        "updated_at": "2026-10-28"
-    },
-    {
-        "name": "not-much",
-        "url": "https://github.com/imgios/not-much",
-        "stargazers_count": 64,
-        "forks_count": 21,
-        "tags": [
-            "blog",
-            "dark",
-            "minimal"
-        ],
-        "updated_at": "2026-10-03"
-    },
-    {
         "name": "accessible-minimalism-hugo-theme",
         "url": "https://github.com/leonstafford/accessible-minimalism-hugo-theme",
         "stargazers_count": 63,
@@ -1700,6 +1726,17 @@
             "minimal"
         ],
         "updated_at": "2026-03-29"
+    },
+    {
+        "name": "LucentLink-Hugo",
+        "url": "https://github.com/cx48/LucentLink-Hugo",
+        "stargazers_count": 62,
+        "forks_count": 14,
+        "tags": [
+            "landing",
+            "tailwind"
+        ],
+        "updated_at": "2026-05-29"
     },
     {
         "name": "bootstrap-bp-hugo-theme",
@@ -1719,8 +1756,8 @@
     {
         "name": "hugo-mana-theme",
         "url": "https://github.com/Livour/hugo-mana-theme",
-        "stargazers_count": 60,
-        "forks_count": 24,
+        "stargazers_count": 61,
+        "forks_count": 25,
         "tags": [
             "blog",
             "dark",
@@ -1736,13 +1773,13 @@
     {
         "name": "hugo-theme-notrack",
         "url": "https://github.com/gevhaz/hugo-theme-notrack",
-        "stargazers_count": 60,
+        "stargazers_count": 61,
         "forks_count": 40,
         "tags": [
             "minimal",
             "personal"
         ],
-        "updated_at": "2026-10-31"
+        "updated_at": "2026-11-16"
     },
     {
         "name": "hugo-theme-quint",
@@ -1759,15 +1796,21 @@
         "updated_at": "2026-06-20"
     },
     {
-        "name": "LucentLink-Hugo",
-        "url": "https://github.com/cx48/LucentLink-Hugo",
+        "name": "careercanvas",
+        "url": "https://github.com/felipecordero/careercanvas",
         "stargazers_count": 59,
-        "forks_count": 14,
+        "forks_count": 29,
         "tags": [
+            "blog",
+            "company",
+            "dark",
             "landing",
+            "light",
+            "personal",
+            "portfolio",
             "tailwind"
         ],
-        "updated_at": "2026-05-29"
+        "updated_at": "2026-11-22"
     },
     {
         "name": "shadocs",
@@ -1778,7 +1821,7 @@
             "docs",
             "landing"
         ],
-        "updated_at": "2026-10-21"
+        "updated_at": "2026-11-30"
     },
     {
         "name": "slick",
@@ -1794,27 +1837,10 @@
         "updated_at": "2026-10-19"
     },
     {
-        "name": "careercanvas",
-        "url": "https://github.com/felipecordero/careercanvas",
-        "stargazers_count": 58,
-        "forks_count": 27,
-        "tags": [
-            "blog",
-            "company",
-            "dark",
-            "landing",
-            "light",
-            "personal",
-            "portfolio",
-            "tailwind"
-        ],
-        "updated_at": "2026-10-27"
-    },
-    {
         "name": "hugo-astatine-theme",
         "url": "https://github.com/hugcis/hugo-astatine-theme",
         "stargazers_count": 58,
-        "forks_count": 32,
+        "forks_count": 31,
         "tags": [
             "blog",
             "dark",
@@ -1826,10 +1852,10 @@
     {
         "name": "dario",
         "url": "https://github.com/GrantBirki/dario",
-        "stargazers_count": 54,
+        "stargazers_count": 55,
         "forks_count": 17,
         "tags": [],
-        "updated_at": "2026-10-04"
+        "updated_at": "2026-11-27"
     },
     {
         "name": "hugo-rocinante",
@@ -1857,7 +1883,7 @@
             "multilingual",
             "personal"
         ],
-        "updated_at": "2026-10-28"
+        "updated_at": "2026-11-17"
     },
     {
         "name": "kraiklyn",
@@ -1870,32 +1896,6 @@
             "minimal"
         ],
         "updated_at": "2025-06-30"
-    },
-    {
-        "name": "ink-free",
-        "url": "https://github.com/chollinger93/ink-free",
-        "stargazers_count": 51,
-        "forks_count": 31,
-        "tags": [
-            "blog",
-            "dark",
-            "minimal",
-            "personal",
-            "portfolio"
-        ],
-        "updated_at": "2025-05-15"
-    },
-    {
-        "name": "charaka-hugo-theme",
-        "url": "https://github.com/natarajmb/charaka-hugo-theme",
-        "stargazers_count": 50,
-        "forks_count": 31,
-        "tags": [
-            "blog",
-            "minimal",
-            "personal"
-        ],
-        "updated_at": "2026-03-25"
     },
     {
         "name": "Niello",
@@ -1961,7 +1961,7 @@
         "name": "hugo-PolyRhythmic",
         "url": "https://github.com/wonyoung-jang/hugo-PolyRhythmic",
         "stargazers_count": 41,
-        "forks_count": 1,
+        "forks_count": 0,
         "tags": [
             "archive",
             "blog",
@@ -1977,33 +1977,9 @@
         "updated_at": "2026-02-21"
     },
     {
-        "name": "hugo-theme-flat",
-        "url": "https://github.com/leafee98/hugo-theme-flat",
-        "stargazers_count": 41,
-        "forks_count": 22,
-        "tags": [
-            "blog",
-            "dark",
-            "light",
-            "personal"
-        ],
-        "updated_at": "2026-02-12"
-    },
-    {
-        "name": "roadster",
-        "url": "https://github.com/mansoorbarri/roadster",
-        "stargazers_count": 41,
-        "forks_count": 16,
-        "tags": [
-            "blog",
-            "light"
-        ],
-        "updated_at": "2026-03-30"
-    },
-    {
         "name": "hugo-up-business",
         "url": "https://github.com/writeonlycode/hugo-up-business",
-        "stargazers_count": 40,
+        "stargazers_count": 41,
         "forks_count": 28,
         "tags": [
             "blog",
@@ -2015,6 +1991,30 @@
             "tailwind"
         ],
         "updated_at": "2025-07-09"
+    },
+    {
+        "name": "roadster",
+        "url": "https://github.com/mansoorbarri/roadster",
+        "stargazers_count": 41,
+        "forks_count": 15,
+        "tags": [
+            "blog",
+            "light"
+        ],
+        "updated_at": "2026-03-30"
+    },
+    {
+        "name": "hugo-theme-flat",
+        "url": "https://github.com/leafee98/hugo-theme-flat",
+        "stargazers_count": 40,
+        "forks_count": 22,
+        "tags": [
+            "blog",
+            "dark",
+            "light",
+            "personal"
+        ],
+        "updated_at": "2026-02-12"
     },
     {
         "name": "agnes-hugo-theme",
@@ -2057,23 +2057,10 @@
     {
         "name": "kayal",
         "url": "https://github.com/mnjm/kayal",
-        "stargazers_count": 38,
+        "stargazers_count": 39,
         "forks_count": 14,
         "tags": [],
         "updated_at": "2026-10-30"
-    },
-    {
-        "name": "L1nkr",
-        "url": "https://github.com/chrede88/L1nkr",
-        "stargazers_count": 37,
-        "forks_count": 5,
-        "tags": [
-            "dark",
-            "dark mode",
-            "light",
-            "minimal"
-        ],
-        "updated_at": "2026-09-28"
     },
     {
         "name": "theme-start",
@@ -2081,12 +2068,12 @@
         "stargazers_count": 36,
         "forks_count": 6,
         "tags": [],
-        "updated_at": "2026-10-28"
+        "updated_at": "2026-11-20"
     },
     {
         "name": "hugo.386",
         "url": "https://github.com/jmfergeau/hugo.386",
-        "stargazers_count": 33,
+        "stargazers_count": 35,
         "forks_count": 19,
         "tags": [
             "blog"
@@ -2096,7 +2083,7 @@
     {
         "name": "port-hugo",
         "url": "https://github.com/tylersayshi/port-hugo",
-        "stargazers_count": 33,
+        "stargazers_count": 34,
         "forks_count": 37,
         "tags": [
             "bootstrap",
@@ -2108,19 +2095,19 @@
     {
         "name": "vintage-web-hugo-theme",
         "url": "https://github.com/madebydia/vintage-web-hugo-theme",
-        "stargazers_count": 32,
+        "stargazers_count": 34,
         "forks_count": 3,
         "tags": [
             "blog",
             "minimal",
             "personal"
         ],
-        "updated_at": "2026-06-25"
+        "updated_at": "2026-11-25"
     },
     {
         "name": "hugo-JuiceBar",
         "url": "https://github.com/hotjuicew/hugo-JuiceBar",
-        "stargazers_count": 31,
+        "stargazers_count": 32,
         "forks_count": 12,
         "tags": [
             "blog"
@@ -2138,6 +2125,28 @@
             "personal"
         ],
         "updated_at": "2026-05-19"
+    },
+    {
+        "name": "theme",
+        "url": "https://github.com/hugo-porto/theme",
+        "stargazers_count": 31,
+        "forks_count": 12,
+        "tags": [
+            "minimal",
+            "portfolio"
+        ],
+        "updated_at": "2026-02-18"
+    },
+    {
+        "name": "hudocs",
+        "url": "https://github.com/zkreations/hudocs",
+        "stargazers_count": 30,
+        "forks_count": 4,
+        "tags": [
+            "docs",
+            "multilingual"
+        ],
+        "updated_at": "2026-11-15"
     },
     {
         "name": "inkblotty",
@@ -2160,10 +2169,37 @@
         "updated_at": "2026-03-17"
     },
     {
+        "name": "heyo-hugo-theme",
+        "url": "https://github.com/LucasVadilho/heyo-hugo-theme",
+        "stargazers_count": 29,
+        "forks_count": 4,
+        "tags": [
+            "blog",
+            "dark",
+            "dark mode",
+            "light",
+            "minimal",
+            "personal"
+        ],
+        "updated_at": "2025-07-31"
+    },
+    {
+        "name": "sada",
+        "url": "https://github.com/darshanbaral/sada",
+        "stargazers_count": 29,
+        "forks_count": 24,
+        "tags": [
+            "landing",
+            "portfolio",
+            "tailwind"
+        ],
+        "updated_at": "2026-03-25"
+    },
+    {
         "name": "coming-soon",
         "url": "https://github.com/mansoorbarri/coming-soon",
         "stargazers_count": 28,
-        "forks_count": 27,
+        "forks_count": 26,
         "tags": [
             "dark",
             "minimal",
@@ -2175,24 +2211,9 @@
         "name": "Corporio",
         "url": "https://github.com/AminZibayi/Corporio",
         "stargazers_count": 28,
-        "forks_count": 12,
+        "forks_count": 13,
         "tags": [],
         "updated_at": "2026-04-13"
-    },
-    {
-        "name": "heyo-hugo-theme",
-        "url": "https://github.com/LucasVadilho/heyo-hugo-theme",
-        "stargazers_count": 28,
-        "forks_count": 4,
-        "tags": [
-            "blog",
-            "dark",
-            "dark mode",
-            "light",
-            "minimal",
-            "personal"
-        ],
-        "updated_at": "2025-07-31"
     },
     {
         "name": "hugo-theme-event",
@@ -2208,18 +2229,6 @@
         "updated_at": "2026-10-10"
     },
     {
-        "name": "sada",
-        "url": "https://github.com/darshanbaral/sada",
-        "stargazers_count": 28,
-        "forks_count": 24,
-        "tags": [
-            "landing",
-            "portfolio",
-            "tailwind"
-        ],
-        "updated_at": "2026-03-25"
-    },
-    {
         "name": "zahi",
         "url": "https://github.com/mohamedelhefni/zahi",
         "stargazers_count": 28,
@@ -2231,7 +2240,7 @@
             "minimal",
             "personal"
         ],
-        "updated_at": "2026-10-20"
+        "updated_at": "2026-11-10"
     },
     {
         "name": "hugo-theme-void",
@@ -2248,6 +2257,19 @@
         "updated_at": "2026-09-08"
     },
     {
+        "name": "hugolify-theme",
+        "url": "https://github.com/Hugolify/hugolify-theme",
+        "stargazers_count": 27,
+        "forks_count": 6,
+        "tags": [
+            "bootstrap",
+            "contact",
+            "minimal",
+            "multilingual"
+        ],
+        "updated_at": "2026-12-01"
+    },
+    {
         "name": "loficode-hugo-theme",
         "url": "https://github.com/madebydia/loficode-hugo-theme",
         "stargazers_count": 27,
@@ -2259,20 +2281,27 @@
             "personal",
             "portfolio"
         ],
-        "updated_at": "2026-06-25"
+        "updated_at": "2026-11-21"
     },
     {
-        "name": "hugolify-theme",
-        "url": "https://github.com/Hugolify/hugolify-theme",
+        "name": "demius",
+        "url": "https://github.com/demius782/demius",
         "stargazers_count": 26,
-        "forks_count": 6,
+        "forks_count": 3,
         "tags": [
-            "bootstrap",
-            "contact",
-            "minimal",
+            "blog",
+            "gallery",
             "multilingual"
         ],
-        "updated_at": "2026-10-29"
+        "updated_at": "2026-04-08"
+    },
+    {
+        "name": "freshpink",
+        "url": "https://github.com/elecbrandy/freshpink",
+        "stargazers_count": 26,
+        "forks_count": 3,
+        "tags": [],
+        "updated_at": "2026-02-06"
     },
     {
         "name": "vnovel",
@@ -2289,24 +2318,21 @@
         "updated_at": "2026-02-19"
     },
     {
-        "name": "demius",
-        "url": "https://github.com/demius782/demius",
+        "name": "hugo-neso",
+        "url": "https://github.com/babeneso/hugo-neso",
         "stargazers_count": 25,
-        "forks_count": 3,
+        "forks_count": 5,
         "tags": [
             "blog",
-            "gallery",
-            "multilingual"
+            "dark mode",
+            "landing",
+            "minimal",
+            "multilingual",
+            "personal",
+            "portfolio",
+            "tailwind"
         ],
-        "updated_at": "2026-04-08"
-    },
-    {
-        "name": "freshpink",
-        "url": "https://github.com/elecbrandy/freshpink",
-        "stargazers_count": 25,
-        "forks_count": 3,
-        "tags": [],
-        "updated_at": "2026-02-06"
+        "updated_at": "2025-10-14"
     },
     {
         "name": "simplog",
@@ -2317,7 +2343,7 @@
             "blog",
             "minimal"
         ],
-        "updated_at": "2026-10-30"
+        "updated_at": "2026-11-24"
     },
     {
         "name": "capsule",
@@ -2338,32 +2364,16 @@
         "updated_at": "2026-05-17"
     },
     {
-        "name": "hugo-neso",
-        "url": "https://github.com/babeneso/hugo-neso",
-        "stargazers_count": 24,
-        "forks_count": 6,
+        "name": "hugo-emacs-theme",
+        "url": "https://github.com/ArthurHeymans/hugo-emacs-theme",
+        "stargazers_count": 22,
+        "forks_count": 4,
         "tags": [
             "blog",
-            "dark mode",
-            "landing",
-            "minimal",
-            "multilingual",
-            "personal",
-            "portfolio",
-            "tailwind"
+            "dark",
+            "light"
         ],
-        "updated_at": "2025-10-14"
-    },
-    {
-        "name": "hudocs",
-        "url": "https://github.com/zkreations/hudocs",
-        "stargazers_count": 22,
-        "forks_count": 3,
-        "tags": [
-            "docs",
-            "multilingual"
-        ],
-        "updated_at": "2026-10-01"
+        "updated_at": "2026-06-05"
     },
     {
         "name": "hugo-theme-sk3",
@@ -2380,16 +2390,17 @@
         "updated_at": "2026-05-19"
     },
     {
-        "name": "hugo-emacs-theme",
-        "url": "https://github.com/ArthurHeymans/hugo-emacs-theme",
+        "name": "nerdy",
+        "url": "https://github.com/hugo-themes/nerdy",
         "stargazers_count": 21,
-        "forks_count": 4,
+        "forks_count": 7,
         "tags": [
             "blog",
-            "dark",
-            "light"
+            "personal",
+            "portfolio",
+            "tailwind"
         ],
-        "updated_at": "2026-06-05"
+        "updated_at": "2026-11-14"
     },
     {
         "name": "glim-midnight",
@@ -2436,6 +2447,18 @@
         "updated_at": "2026-07-23"
     },
     {
+        "name": "huey",
+        "url": "https://github.com/alloydwhitlock/huey",
+        "stargazers_count": 19,
+        "forks_count": 9,
+        "tags": [
+            "blog",
+            "light",
+            "minimal"
+        ],
+        "updated_at": "2026-06-22"
+    },
+    {
         "name": "hugo-theme-doors",
         "url": "https://github.com/zzzmisa/hugo-theme-doors",
         "stargazers_count": 19,
@@ -2456,7 +2479,7 @@
         "name": "hugo-theme-walden",
         "url": "https://github.com/Homecat805/hugo-theme-walden",
         "stargazers_count": 19,
-        "forks_count": 8,
+        "forks_count": 7,
         "tags": [
             "blog",
             "multilingual",
@@ -2465,17 +2488,15 @@
         "updated_at": "2025-12-26"
     },
     {
-        "name": "nerdy",
-        "url": "https://github.com/hugo-themes/nerdy",
+        "name": "linkshrubbery",
+        "url": "https://github.com/tohn/linkshrubbery",
         "stargazers_count": 19,
-        "forks_count": 7,
+        "forks_count": 2,
         "tags": [
-            "blog",
-            "personal",
-            "portfolio",
-            "tailwind"
+            "minimal",
+            "personal"
         ],
-        "updated_at": "2026-07-16"
+        "updated_at": "2026-05-18"
     },
     {
         "name": "vortisil",
@@ -2489,18 +2510,6 @@
             "personal"
         ],
         "updated_at": "2025-06-27"
-    },
-    {
-        "name": "huey",
-        "url": "https://github.com/alloydwhitlock/huey",
-        "stargazers_count": 18,
-        "forks_count": 9,
-        "tags": [
-            "blog",
-            "light",
-            "minimal"
-        ],
-        "updated_at": "2026-06-22"
     },
     {
         "name": "hugo-classless",
@@ -2538,17 +2547,6 @@
         "updated_at": "2026-10-18"
     },
     {
-        "name": "linkshrubbery",
-        "url": "https://github.com/tohn/linkshrubbery",
-        "stargazers_count": 18,
-        "forks_count": 2,
-        "tags": [
-            "minimal",
-            "personal"
-        ],
-        "updated_at": "2026-05-18"
-    },
-    {
         "name": "materialize-bp-hugo-theme",
         "url": "https://github.com/spech66/materialize-bp-hugo-theme",
         "stargazers_count": 18,
@@ -2571,12 +2569,40 @@
         "updated_at": "2026-03-17"
     },
     {
+        "name": "ritzy",
+        "url": "https://github.com/ddritzenhoff/ritzy",
+        "stargazers_count": 18,
+        "forks_count": 5,
+        "tags": [
+            "blog",
+            "minimal",
+            "personal"
+        ],
+        "updated_at": "2025-06-20"
+    },
+    {
         "name": "triple-hyde",
         "url": "https://github.com/derme302/triple-hyde",
         "stargazers_count": 18,
         "forks_count": 10,
         "tags": [],
         "updated_at": "2026-10-22"
+    },
+    {
+        "name": "hugo-agency-web",
+        "url": "https://github.com/writeonlycode/hugo-agency-web",
+        "stargazers_count": 17,
+        "forks_count": 16,
+        "tags": [
+            "blog",
+            "company",
+            "landing",
+            "light",
+            "personal",
+            "portfolio",
+            "tailwind"
+        ],
+        "updated_at": "2025-07-09"
     },
     {
         "name": "hugo-news",
@@ -2593,7 +2619,7 @@
         "name": "hugo-theme-hamburg",
         "url": "https://github.com/hauke96/hugo-theme-hamburg",
         "stargazers_count": 17,
-        "forks_count": 12,
+        "forks_count": 11,
         "tags": [
             "blog",
             "minimal",
@@ -2602,32 +2628,15 @@
         "updated_at": "2026-08-27"
     },
     {
-        "name": "ritzy",
-        "url": "https://github.com/ddritzenhoff/ritzy",
+        "name": "indiepaper",
+        "url": "https://github.com/brennanbrown/indiepaper",
         "stargazers_count": 17,
-        "forks_count": 4,
+        "forks_count": 1,
         "tags": [
             "blog",
-            "minimal",
-            "personal"
+            "minimal"
         ],
-        "updated_at": "2025-06-20"
-    },
-    {
-        "name": "hugo-agency-web",
-        "url": "https://github.com/writeonlycode/hugo-agency-web",
-        "stargazers_count": 16,
-        "forks_count": 16,
-        "tags": [
-            "blog",
-            "company",
-            "landing",
-            "light",
-            "personal",
-            "portfolio",
-            "tailwind"
-        ],
-        "updated_at": "2025-07-09"
+        "updated_at": "2026-06-25"
     },
     {
         "name": "hugo-myportfolio-theme",
@@ -2644,19 +2653,6 @@
         "updated_at": "2025-06-11"
     },
     {
-        "name": "hugo-trainsh",
-        "url": "https://github.com/binbinsh/hugo-trainsh",
-        "stargazers_count": 16,
-        "forks_count": 6,
-        "tags": [
-            "blog",
-            "dark",
-            "minimal",
-            "multilingual"
-        ],
-        "updated_at": "2026-05-06"
-    },
-    {
         "name": "simpleit-hugo-theme",
         "url": "https://github.com/marcanuy/simpleit-hugo-theme",
         "stargazers_count": 16,
@@ -2667,15 +2663,18 @@
         "updated_at": "2026-03-25"
     },
     {
-        "name": "indiepaper",
-        "url": "https://github.com/brennanbrown/indiepaper",
-        "stargazers_count": 15,
-        "forks_count": 1,
+        "name": "enervoid-theme",
+        "url": "https://github.com/Enerhim/enervoid-theme",
+        "stargazers_count": 14,
+        "forks_count": 2,
         "tags": [
             "blog",
-            "minimal"
+            "dark",
+            "minimal",
+            "personal",
+            "tailwind"
         ],
-        "updated_at": "2026-06-25"
+        "updated_at": "2026-09-29"
     },
     {
         "name": "hugo-theme-prav",
@@ -2688,6 +2687,54 @@
             "light",
             "minimal",
             "two-column"
+        ],
+        "updated_at": "2026-10-05"
+    },
+    {
+        "name": "hugo-trainsh",
+        "url": "https://github.com/binbinsh/hugo-trainsh",
+        "stargazers_count": 14,
+        "forks_count": 6,
+        "tags": [
+            "blog",
+            "dark",
+            "minimal",
+            "multilingual"
+        ],
+        "updated_at": "2026-05-06"
+    },
+    {
+        "name": "somestyleplease",
+        "url": "https://github.com/004822/somestyleplease",
+        "stargazers_count": 14,
+        "forks_count": 2,
+        "tags": [
+            "blog",
+            "minimal"
+        ],
+        "updated_at": "2026-10-09"
+    },
+    {
+        "name": "explore",
+        "url": "https://github.com/yogirk/explore",
+        "stargazers_count": 13,
+        "forks_count": 4,
+        "tags": [
+            "blog",
+            "minimal"
+        ],
+        "updated_at": "2026-04-06"
+    },
+    {
+        "name": "flex-bp-hugo-cv",
+        "url": "https://github.com/spech66/flex-bp-hugo-cv",
+        "stargazers_count": 13,
+        "forks_count": 6,
+        "tags": [
+            "dark",
+            "light",
+            "minimal",
+            "multilingual"
         ],
         "updated_at": "2026-10-05"
     },
@@ -2705,17 +2752,6 @@
         "updated_at": "2026-07-02"
     },
     {
-        "name": "somestyleplease",
-        "url": "https://github.com/004822/somestyleplease",
-        "stargazers_count": 13,
-        "forks_count": 2,
-        "tags": [
-            "blog",
-            "minimal"
-        ],
-        "updated_at": "2026-10-09"
-    },
-    {
         "name": "bodhi",
         "url": "https://github.com/rhnvrm/bodhi",
         "stargazers_count": 12,
@@ -2725,45 +2761,7 @@
             "minimal",
             "personal"
         ],
-        "updated_at": "2026-06-03"
-    },
-    {
-        "name": "enervoid-theme",
-        "url": "https://github.com/Enerhim/enervoid-theme",
-        "stargazers_count": 12,
-        "forks_count": 2,
-        "tags": [
-            "blog",
-            "dark",
-            "minimal",
-            "personal",
-            "tailwind"
-        ],
-        "updated_at": "2026-09-29"
-    },
-    {
-        "name": "explore",
-        "url": "https://github.com/yogirk/explore",
-        "stargazers_count": 12,
-        "forks_count": 4,
-        "tags": [
-            "blog",
-            "minimal"
-        ],
-        "updated_at": "2026-04-06"
-    },
-    {
-        "name": "flex-bp-hugo-cv",
-        "url": "https://github.com/spech66/flex-bp-hugo-cv",
-        "stargazers_count": 12,
-        "forks_count": 6,
-        "tags": [
-            "dark",
-            "light",
-            "minimal",
-            "multilingual"
-        ],
-        "updated_at": "2026-10-05"
+        "updated_at": "2026-11-10"
     },
     {
         "name": "hugo-theme-yassi",
@@ -2795,7 +2793,7 @@
         "name": "hugo-theme-fluidity",
         "url": "https://github.com/wayjam/hugo-theme-fluidity",
         "stargazers_count": 11,
-        "forks_count": 6,
+        "forks_count": 5,
         "tags": [
             "archive",
             "blog",
@@ -2806,16 +2804,18 @@
         "updated_at": "2026-03-06"
     },
     {
-        "name": "hugo-theme-sk2",
-        "url": "https://github.com/J-Siu/hugo-theme-sk2",
-        "stargazers_count": 11,
-        "forks_count": 5,
+        "name": "blank-magazine",
+        "url": "https://github.com/codesign2020/blank-magazine",
+        "stargazers_count": 10,
+        "forks_count": 0,
         "tags": [
             "blog",
+            "gallery",
+            "magazine",
             "minimal",
             "personal"
         ],
-        "updated_at": "2026-05-19"
+        "updated_at": "2026-09-03"
     },
     {
         "name": "hugo-air",
@@ -2828,7 +2828,19 @@
             "gallery",
             "portfolio"
         ],
-        "updated_at": "2026-10-31"
+        "updated_at": "2026-11-14"
+    },
+    {
+        "name": "hugo-theme-sk2",
+        "url": "https://github.com/J-Siu/hugo-theme-sk2",
+        "stargazers_count": 10,
+        "forks_count": 5,
+        "tags": [
+            "blog",
+            "minimal",
+            "personal"
+        ],
+        "updated_at": "2026-05-19"
     },
     {
         "name": "hugo-theme-swiss-operator",
@@ -2870,7 +2882,7 @@
         "name": "Berenice",
         "url": "https://github.com/22decembre/Berenice",
         "stargazers_count": 9,
-        "forks_count": 0,
+        "forks_count": 1,
         "tags": [
             "gallery",
             "personal"
@@ -2888,6 +2900,44 @@
         "updated_at": "2025-12-03"
     },
     {
+        "name": "hugo-kawaii",
+        "url": "https://github.com/didvc/hugo-kawaii",
+        "stargazers_count": 9,
+        "forks_count": 6,
+        "tags": [
+            "blog",
+            "dark",
+            "minimal"
+        ],
+        "updated_at": "2026-09-25"
+    },
+    {
+        "name": "hugo-pure",
+        "url": "https://github.com/undus5/hugo-pure",
+        "stargazers_count": 9,
+        "forks_count": 6,
+        "tags": [
+            "blog",
+            "dark",
+            "light",
+            "minimal",
+            "multilingual"
+        ],
+        "updated_at": "2026-11-02"
+    },
+    {
+        "name": "kopi",
+        "url": "https://github.com/bect/kopi",
+        "stargazers_count": 9,
+        "forks_count": 4,
+        "tags": [
+            "blog",
+            "magazine",
+            "personal"
+        ],
+        "updated_at": "2026-09-16"
+    },
+    {
         "name": "moonwalk-hugo",
         "url": "https://github.com/ArkhamCookie/moonwalk-hugo",
         "stargazers_count": 9,
@@ -2901,30 +2951,42 @@
         "updated_at": "2026-08-23"
     },
     {
-        "name": "blank-magazine",
-        "url": "https://github.com/codesign2020/blank-magazine",
+        "name": "nuno",
+        "url": "https://github.com/that-daniel/nuno",
+        "stargazers_count": 9,
+        "forks_count": 1,
+        "tags": [
+            "blog",
+            "dark",
+            "minimal",
+            "personal"
+        ],
+        "updated_at": "2026-09-22"
+    },
+    {
+        "name": "chaos-theme",
+        "url": "https://github.com/delphij/chaos-theme",
+        "stargazers_count": 8,
+        "forks_count": 1,
+        "tags": [
+            "blog",
+            "minimal",
+            "multilingual"
+        ],
+        "updated_at": "2026-12-01"
+    },
+    {
+        "name": "hugo-mini",
+        "url": "https://github.com/zavarovkv/hugo-mini",
         "stargazers_count": 8,
         "forks_count": 0,
         "tags": [
             "blog",
-            "gallery",
-            "magazine",
+            "dark",
             "minimal",
             "personal"
         ],
-        "updated_at": "2026-09-03"
-    },
-    {
-        "name": "hugo-kawaii",
-        "url": "https://github.com/didvc/hugo-kawaii",
-        "stargazers_count": 8,
-        "forks_count": 6,
-        "tags": [
-            "blog",
-            "dark",
-            "minimal"
-        ],
-        "updated_at": "2026-09-25"
+        "updated_at": "2026-12-01"
     },
     {
         "name": "hugo-modus",
@@ -2941,42 +3003,40 @@
         "updated_at": "2026-08-12"
     },
     {
-        "name": "hugo-pure",
-        "url": "https://github.com/undus5/hugo-pure",
+        "name": "hugo-omegion",
+        "url": "https://github.com/omegion/hugo-omegion",
         "stargazers_count": 8,
-        "forks_count": 6,
+        "forks_count": 2,
         "tags": [
             "blog",
-            "dark",
-            "light",
             "minimal",
-            "multilingual"
+            "personal",
+            "portfolio"
         ],
-        "updated_at": "2026-10-31"
+        "updated_at": "2026-10-01"
+    },
+    {
+        "name": "hugo-theme-retrocss",
+        "url": "https://github.com/PhantomPixelDev/hugo-theme-retrocss",
+        "stargazers_count": 8,
+        "forks_count": 0,
+        "tags": [
+            "blog",
+            "docs"
+        ],
+        "updated_at": "2026-09-08"
     },
     {
         "name": "hugo-theme-stacknote",
         "url": "https://github.com/myimilo/hugo-theme-stacknote",
         "stargazers_count": 8,
-        "forks_count": 2,
+        "forks_count": 3,
         "tags": [
             "blog",
             "minimal",
             "personal"
         ],
         "updated_at": "2026-09-08"
-    },
-    {
-        "name": "kopi",
-        "url": "https://github.com/bect/kopi",
-        "stargazers_count": 8,
-        "forks_count": 4,
-        "tags": [
-            "blog",
-            "magazine",
-            "personal"
-        ],
-        "updated_at": "2026-09-16"
     },
     {
         "name": "sans",
@@ -2994,6 +3054,20 @@
         "updated_at": "2026-01-11"
     },
     {
+        "name": "scanlines",
+        "url": "https://github.com/wthouse/scanlines",
+        "stargazers_count": 8,
+        "forks_count": 0,
+        "tags": [
+            "blog",
+            "dark",
+            "minimal",
+            "personal",
+            "sass"
+        ],
+        "updated_at": "2026-11-03"
+    },
+    {
         "name": "Scholar-Lite",
         "url": "https://github.com/Yiming-M/Scholar-Lite",
         "stargazers_count": 8,
@@ -3006,17 +3080,32 @@
         "updated_at": "2025-08-21"
     },
     {
-        "name": "hugo-omegion",
-        "url": "https://github.com/omegion/hugo-omegion",
+        "name": "hugo-contour",
+        "url": "https://github.com/mobiusone-org/hugo-contour",
         "stargazers_count": 7,
         "forks_count": 2,
         "tags": [
             "blog",
-            "minimal",
-            "personal",
-            "portfolio"
+            "minimal"
         ],
-        "updated_at": "2026-10-01"
+        "updated_at": "2026-11-17"
+    },
+    {
+        "name": "hugo-foxx",
+        "url": "https://github.com/foxihd/hugo-foxx",
+        "stargazers_count": 7,
+        "forks_count": 1,
+        "tags": [
+            "archive",
+            "blog",
+            "dark",
+            "landing",
+            "light",
+            "minimal",
+            "multilingual",
+            "personal"
+        ],
+        "updated_at": "2026-11-27"
     },
     {
         "name": "hugo-theme-island",
@@ -3043,7 +3132,33 @@
             "light",
             "personal"
         ],
-        "updated_at": "2026-09-25"
+        "updated_at": "2026-11-15"
+    },
+    {
+        "name": "kana-hugo-theme",
+        "url": "https://github.com/ChrisWiegman/kana-hugo-theme",
+        "stargazers_count": 7,
+        "forks_count": 2,
+        "tags": [
+            "blog",
+            "dark",
+            "minimal"
+        ],
+        "updated_at": "2026-11-12"
+    },
+    {
+        "name": "rewired",
+        "url": "https://github.com/RigleGit/rewired",
+        "stargazers_count": 7,
+        "forks_count": 2,
+        "tags": [
+            "blog",
+            "dark",
+            "minimal",
+            "multilingual",
+            "portfolio"
+        ],
+        "updated_at": "2026-05-16"
     },
     {
         "name": "austere-theme-hugo",
@@ -3068,7 +3183,7 @@
             "minimal",
             "personal"
         ],
-        "updated_at": "2026-10-24"
+        "updated_at": "2026-11-28"
     },
     {
         "name": "hugo-ht",
@@ -3081,18 +3196,6 @@
             "multilingual"
         ],
         "updated_at": "2026-07-20"
-    },
-    {
-        "name": "kana-hugo-theme",
-        "url": "https://github.com/ChrisWiegman/kana-hugo-theme",
-        "stargazers_count": 6,
-        "forks_count": 2,
-        "tags": [
-            "blog",
-            "dark",
-            "minimal"
-        ],
-        "updated_at": "2026-10-27"
     },
     {
         "name": "kong-htop",
@@ -3109,31 +3212,16 @@
         "updated_at": "2025-11-25"
     },
     {
-        "name": "nuno",
-        "url": "https://github.com/that-daniel/nuno",
-        "stargazers_count": 6,
-        "forks_count": 2,
-        "tags": [
-            "blog",
-            "dark",
-            "minimal",
-            "personal"
-        ],
-        "updated_at": "2026-09-22"
-    },
-    {
-        "name": "rewired",
-        "url": "https://github.com/RigleGit/rewired",
+        "name": "noesis",
+        "url": "https://github.com/josephhutch/noesis",
         "stargazers_count": 6,
         "forks_count": 1,
         "tags": [
             "blog",
-            "dark",
             "minimal",
-            "multilingual",
-            "portfolio"
+            "personal"
         ],
-        "updated_at": "2026-05-16"
+        "updated_at": "2026-10-06"
     },
     {
         "name": "drishtikon",
@@ -3176,24 +3264,7 @@
             "personal",
             "tailwind"
         ],
-        "updated_at": "2026-10-17"
-    },
-    {
-        "name": "hugo-foxx",
-        "url": "https://github.com/foxihd/hugo-foxx",
-        "stargazers_count": 5,
-        "forks_count": 1,
-        "tags": [
-            "archive",
-            "blog",
-            "dark",
-            "landing",
-            "light",
-            "minimal",
-            "multilingual",
-            "personal"
-        ],
-        "updated_at": "2026-10-23"
+        "updated_at": "2026-11-15"
     },
     {
         "name": "hugo-fraktur-theme",
@@ -3204,18 +3275,74 @@
             "blog",
             "minimal"
         ],
-        "updated_at": "2026-10-05"
+        "updated_at": "2026-11-03"
     },
     {
-        "name": "hugo-theme-retrocss",
-        "url": "https://github.com/PhantomPixelDev/hugo-theme-retrocss",
+        "name": "hugo-macchiato",
+        "url": "https://github.com/abhyuday-fr/hugo-macchiato",
+        "stargazers_count": 5,
+        "forks_count": 1,
+        "tags": [
+            "blog",
+            "dark",
+            "minimal"
+        ],
+        "updated_at": "2026-08-06"
+    },
+    {
+        "name": "hugo-seotax",
+        "url": "https://github.com/minyeamer/hugo-seotax",
+        "stargazers_count": 5,
+        "forks_count": 2,
+        "tags": [
+            "blog",
+            "dark",
+            "dark mode",
+            "light",
+            "multilingual"
+        ],
+        "updated_at": "2026-11-08"
+    },
+    {
+        "name": "hugo-theme-freaky",
+        "url": "https://github.com/freaktopus/hugo-theme-freaky",
         "stargazers_count": 5,
         "forks_count": 0,
         "tags": [
             "blog",
-            "docs"
+            "dark",
+            "minimal",
+            "personal",
+            "portfolio"
         ],
-        "updated_at": "2026-09-08"
+        "updated_at": "2026-09-06"
+    },
+    {
+        "name": "hugo-theme-pico-corp",
+        "url": "https://github.com/PhantomPixelDev/hugo-theme-pico-corp",
+        "stargazers_count": 5,
+        "forks_count": 0,
+        "tags": [
+            "agency",
+            "blog",
+            "company",
+            "minimal",
+            "portfolio"
+        ],
+        "updated_at": "2026-09-13"
+    },
+    {
+        "name": "hugo-theme-plume",
+        "url": "https://github.com/Dobefu/hugo-theme-plume",
+        "stargazers_count": 5,
+        "forks_count": 2,
+        "tags": [
+            "dark",
+            "docs",
+            "light",
+            "multilingual"
+        ],
+        "updated_at": "2025-12-02"
     },
     {
         "name": "hugo-tokyo-night-terminal-theme",
@@ -3240,6 +3367,35 @@
         "updated_at": "2026-05-05"
     },
     {
+        "name": "no-fate",
+        "url": "https://github.com/OliverObst/no-fate",
+        "stargazers_count": 5,
+        "forks_count": 0,
+        "tags": [
+            "archive",
+            "dark",
+            "light",
+            "multilingual",
+            "portfolio"
+        ],
+        "updated_at": "2026-09-05"
+    },
+    {
+        "name": "sugo",
+        "url": "https://github.com/psugam/sugo",
+        "stargazers_count": 5,
+        "forks_count": 3,
+        "tags": [
+            "blog",
+            "dark",
+            "dark mode",
+            "light",
+            "magazine",
+            "personal"
+        ],
+        "updated_at": "2026-02-25"
+    },
+    {
         "name": "book-landing-hugo-theme",
         "url": "https://github.com/dchucks/book-landing-hugo-theme",
         "stargazers_count": 4,
@@ -3252,94 +3408,99 @@
         "updated_at": "2026-06-13"
     },
     {
-        "name": "hugo-contour",
-        "url": "https://github.com/mobiusone-org/hugo-contour",
-        "stargazers_count": 4,
-        "forks_count": 1,
-        "tags": [
-            "blog",
-            "minimal"
-        ],
-        "updated_at": "2026-10-26"
-    },
-    {
-        "name": "hugo-macchiato",
-        "url": "https://github.com/abhyuday-fr/hugo-macchiato",
-        "stargazers_count": 4,
-        "forks_count": 0,
-        "tags": [
-            "blog",
-            "dark",
-            "minimal"
-        ],
-        "updated_at": "2026-08-06"
-    },
-    {
-        "name": "hugo-mini",
-        "url": "https://github.com/zavarovkv/hugo-mini",
-        "stargazers_count": 4,
-        "forks_count": 0,
-        "tags": [
-            "blog",
-            "dark",
-            "minimal",
-            "personal"
-        ],
-        "updated_at": "2026-10-31"
-    },
-    {
-        "name": "hugo-seotax",
-        "url": "https://github.com/minyeamer/hugo-seotax",
+        "name": "hugo-theme-kiyomi-portfolio",
+        "url": "https://github.com/mathscantor/hugo-theme-kiyomi-portfolio",
         "stargazers_count": 4,
         "forks_count": 2,
         "tags": [
-            "blog",
-            "dark",
-            "dark mode",
             "light",
-            "multilingual"
+            "minimal",
+            "personal",
+            "portfolio"
         ],
-        "updated_at": "2026-10-11"
+        "updated_at": "2026-05-31"
     },
     {
-        "name": "hugo-theme-plume",
-        "url": "https://github.com/Dobefu/hugo-theme-plume",
+        "name": "hugo-theme-sigil",
+        "url": "https://github.com/ouatis/hugo-theme-sigil",
         "stargazers_count": 4,
-        "forks_count": 1,
+        "forks_count": 0,
         "tags": [
+            "blog",
             "dark",
-            "docs",
             "light",
+            "minimal",
             "multilingual"
         ],
-        "updated_at": "2025-12-02"
+        "updated_at": "2026-12-01"
+    },
+    {
+        "name": "hugo-theme-spoon",
+        "url": "https://github.com/noneback/hugo-theme-spoon",
+        "stargazers_count": 4,
+        "forks_count": 0,
+        "tags": [
+            "blog",
+            "dark mode",
+            "minimal",
+            "multilingual"
+        ],
+        "updated_at": "2026-10-10"
+    },
+    {
+        "name": "localcraft",
+        "url": "https://github.com/maciejkosiarski/localcraft",
+        "stargazers_count": 4,
+        "forks_count": 3,
+        "tags": [
+            "blog",
+            "company",
+            "contact",
+            "gallery",
+            "minimal",
+            "multilingual",
+            "portfolio"
+        ],
+        "updated_at": "2026-07-23"
     },
     {
         "name": "sine-die",
         "url": "https://github.com/sinetris/sine-die",
         "stargazers_count": 4,
-        "forks_count": 1,
+        "forks_count": 0,
         "tags": [
             "dark mode",
             "docs",
             "minimal"
         ],
-        "updated_at": "2026-10-26"
+        "updated_at": "2026-11-23"
     },
     {
-        "name": "sugo",
-        "url": "https://github.com/psugam/sugo",
+        "name": "vitis",
+        "url": "https://github.com/mohamedelhefni/vitis",
         "stargazers_count": 4,
         "forks_count": 2,
         "tags": [
             "blog",
             "dark",
-            "dark mode",
             "light",
-            "magazine",
+            "minimal",
             "personal"
         ],
-        "updated_at": "2026-02-25"
+        "updated_at": "2026-10-20"
+    },
+    {
+        "name": "flavor",
+        "url": "https://github.com/baozongwi/flavor",
+        "stargazers_count": 3,
+        "forks_count": 2,
+        "tags": [
+            "blog",
+            "dark mode",
+            "multilingual",
+            "personal"
+        ],
+        "updated_at": "2026-10-23"
     },
     {
         "name": "hugo-foto-theme",
@@ -3391,100 +3552,17 @@
         "updated_at": "2026-10-04"
     },
     {
-        "name": "hugo-theme-kiyomi-portfolio",
-        "url": "https://github.com/mathscantor/hugo-theme-kiyomi-portfolio",
-        "stargazers_count": 3,
-        "forks_count": 1,
-        "tags": [
-            "light",
-            "minimal",
-            "personal",
-            "portfolio"
-        ],
-        "updated_at": "2026-05-31"
-    },
-    {
-        "name": "hugo-theme-pico-corp",
-        "url": "https://github.com/PhantomPixelDev/hugo-theme-pico-corp",
-        "stargazers_count": 3,
-        "forks_count": 0,
-        "tags": [
-            "agency",
-            "blog",
-            "company",
-            "minimal",
-            "portfolio"
-        ],
-        "updated_at": "2026-09-13"
-    },
-    {
-        "name": "hugo-theme-sigil",
-        "url": "https://github.com/ouatis/hugo-theme-sigil",
+        "name": "hugo-theme-spectra",
+        "url": "https://github.com/JoeYang1412/hugo-theme-spectra",
         "stargazers_count": 3,
         "forks_count": 0,
         "tags": [
             "blog",
             "dark",
             "light",
-            "minimal",
             "multilingual"
         ],
-        "updated_at": "2026-10-31"
-    },
-    {
-        "name": "hugo-theme-spoon",
-        "url": "https://github.com/noneback/hugo-theme-spoon",
-        "stargazers_count": 3,
-        "forks_count": 0,
-        "tags": [
-            "blog",
-            "dark mode",
-            "minimal",
-            "multilingual"
-        ],
-        "updated_at": "2026-10-10"
-    },
-    {
-        "name": "localcraft",
-        "url": "https://github.com/maciejkosiarski/localcraft",
-        "stargazers_count": 3,
-        "forks_count": 3,
-        "tags": [
-            "blog",
-            "company",
-            "contact",
-            "gallery",
-            "minimal",
-            "multilingual",
-            "portfolio"
-        ],
-        "updated_at": "2026-07-23"
-    },
-    {
-        "name": "no-fate",
-        "url": "https://github.com/OliverObst/no-fate",
-        "stargazers_count": 3,
-        "forks_count": 0,
-        "tags": [
-            "archive",
-            "dark",
-            "light",
-            "multilingual",
-            "portfolio"
-        ],
-        "updated_at": "2026-09-05"
-    },
-    {
-        "name": "noesis",
-        "url": "https://github.com/josephhutch/noesis",
-        "stargazers_count": 3,
-        "forks_count": 1,
-        "tags": [
-            "blog",
-            "minimal",
-            "personal"
-        ],
-        "updated_at": "2026-10-06"
+        "updated_at": "2026-09-09"
     },
     {
         "name": "pocket-hugo-theme",
@@ -3502,24 +3580,10 @@
         "updated_at": "2026-08-27"
     },
     {
-        "name": "scanlines",
-        "url": "https://github.com/wthouse/scanlines",
-        "stargazers_count": 3,
-        "forks_count": 0,
-        "tags": [
-            "blog",
-            "dark",
-            "minimal",
-            "personal",
-            "sass"
-        ],
-        "updated_at": "2026-08-28"
-    },
-    {
         "name": "vellum",
         "url": "https://github.com/cebor/vellum",
         "stargazers_count": 3,
-        "forks_count": 0,
+        "forks_count": 1,
         "tags": [
             "blog",
             "dark",
@@ -3528,7 +3592,7 @@
             "multilingual",
             "personal"
         ],
-        "updated_at": "2026-10-23"
+        "updated_at": "2026-11-19"
     },
     {
         "name": "DMCC-Hugo-theme",
@@ -3554,42 +3618,43 @@
         "updated_at": "2026-07-19"
     },
     {
-        "name": "flavor",
-        "url": "https://github.com/baozongwi/flavor",
+        "name": "fieldnotes",
+        "url": "https://github.com/maxfettinger/fieldnotes",
         "stargazers_count": 2,
-        "forks_count": 2,
+        "forks_count": 0,
         "tags": [
             "blog",
             "dark mode",
-            "multilingual",
-            "personal"
+            "gallery",
+            "light",
+            "minimal",
+            "personal",
+            "portfolio"
         ],
-        "updated_at": "2026-10-23"
+        "updated_at": "2026-10-19"
     },
     {
         "name": "hugo-theme-devrel",
         "url": "https://github.com/dadoonet/hugo-theme-devrel",
         "stargazers_count": 2,
-        "forks_count": 1,
+        "forks_count": 2,
         "tags": [
             "blog",
             "dark mode",
             "portfolio"
         ],
-        "updated_at": "2026-10-26"
+        "updated_at": "2026-11-30"
     },
     {
-        "name": "hugo-theme-spectra",
-        "url": "https://github.com/JoeYang1412/hugo-theme-spectra",
+        "name": "hugo-theme-popular",
+        "url": "https://github.com/Mariatta/hugo-theme-popular",
         "stargazers_count": 2,
-        "forks_count": 0,
+        "forks_count": 5,
         "tags": [
             "blog",
-            "dark",
-            "light",
-            "multilingual"
+            "docs"
         ],
-        "updated_at": "2026-09-09"
+        "updated_at": "2026-11-28"
     },
     {
         "name": "khata",
@@ -3612,6 +3677,31 @@
         "updated_at": "2026-02-24"
     },
     {
+        "name": "rusty-poison",
+        "url": "https://github.com/RustyDaemon/rusty-poison",
+        "stargazers_count": 2,
+        "forks_count": 1,
+        "tags": [
+            "blog",
+            "dark",
+            "personal"
+        ],
+        "updated_at": "2026-11-29"
+    },
+    {
+        "name": "systemone",
+        "url": "https://github.com/zetxek/systemone",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "tags": [
+            "blog",
+            "dark",
+            "light",
+            "minimal"
+        ],
+        "updated_at": "2026-09-20"
+    },
+    {
         "name": "toph-hugo-theme",
         "url": "https://github.com/justwheel/toph-hugo-theme",
         "stargazers_count": 2,
@@ -3621,21 +3711,7 @@
             "bootstrap",
             "minimal"
         ],
-        "updated_at": "2026-10-31"
-    },
-    {
-        "name": "vitis",
-        "url": "https://github.com/mohamedelhefni/vitis",
-        "stargazers_count": 2,
-        "forks_count": 1,
-        "tags": [
-            "blog",
-            "dark",
-            "light",
-            "minimal",
-            "personal"
-        ],
-        "updated_at": "2026-10-20"
+        "updated_at": "2026-12-01"
     },
     {
         "name": "zen",
@@ -3663,22 +3739,6 @@
         "updated_at": "2026-02-19"
     },
     {
-        "name": "fieldnotes",
-        "url": "https://github.com/maxfettinger/fieldnotes",
-        "stargazers_count": 1,
-        "forks_count": 0,
-        "tags": [
-            "blog",
-            "dark mode",
-            "gallery",
-            "light",
-            "minimal",
-            "personal",
-            "portfolio"
-        ],
-        "updated_at": "2026-10-19"
-    },
-    {
         "name": "financemastery",
         "url": "https://github.com/anastasiiaxfr/financemastery",
         "stargazers_count": 1,
@@ -3703,6 +3763,20 @@
         "updated_at": "2026-05-24"
     },
     {
+        "name": "hugo-felmdrav",
+        "url": "https://github.com/geschke/hugo-felmdrav",
+        "stargazers_count": 1,
+        "forks_count": 1,
+        "tags": [
+            "blog",
+            "bootstrap",
+            "company",
+            "docs",
+            "minimal"
+        ],
+        "updated_at": "2026-06-11"
+    },
+    {
         "name": "hugo-fill-and-stroke",
         "url": "https://github.com/knokmki612/hugo-fill-and-stroke",
         "stargazers_count": 1,
@@ -3712,18 +3786,7 @@
             "dark",
             "multilingual"
         ],
-        "updated_at": "2026-11-01"
-    },
-    {
-        "name": "hugo-theme-popular",
-        "url": "https://github.com/Mariatta/hugo-theme-popular",
-        "stargazers_count": 1,
-        "forks_count": 1,
-        "tags": [
-            "blog",
-            "docs"
-        ],
-        "updated_at": "2026-10-22"
+        "updated_at": "2026-12-01"
     },
     {
         "name": "hugo-twitter-style",
@@ -3759,6 +3822,37 @@
         "updated_at": "2026-06-10"
     },
     {
+        "name": "techly",
+        "url": "https://github.com/m1rm/techly",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "tags": [
+            "archive",
+            "blog",
+            "dark mode",
+            "light mode",
+            "minimal",
+            "newsletter",
+            "personal"
+        ],
+        "updated_at": "2026-11-25"
+    },
+    {
+        "name": "almanac",
+        "url": "https://github.com/Amigoer/almanac",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "tags": [
+            "blog",
+            "magazine",
+            "minimal",
+            "personal",
+            "portfolio",
+            "tailwind"
+        ],
+        "updated_at": "2026-09-27"
+    },
+    {
         "name": "cryptoflow",
         "url": "https://github.com/anastasiiaxfr/cryptoflow",
         "stargazers_count": 0,
@@ -3769,18 +3863,18 @@
         "updated_at": "2026-05-07"
     },
     {
-        "name": "hugo-felmdrav",
-        "url": "https://github.com/geschke/hugo-felmdrav",
+        "name": "evershibui",
+        "url": "https://github.com/9zxu/evershibui",
         "stargazers_count": 0,
-        "forks_count": 1,
+        "forks_count": 0,
         "tags": [
             "blog",
-            "bootstrap",
-            "company",
-            "docs",
-            "minimal"
+            "dark",
+            "light",
+            "minimal",
+            "personal"
         ],
-        "updated_at": "2026-06-11"
+        "updated_at": "2026-09-05"
     },
     {
         "name": "hugo-liftoff",
@@ -3794,7 +3888,7 @@
             "landing",
             "multilingual"
         ],
-        "updated_at": "2026-10-31"
+        "updated_at": "2026-11-22"
     },
     {
         "name": "hugo-mikosch",
@@ -3851,7 +3945,7 @@
             "dark",
             "minimal"
         ],
-        "updated_at": "2026-08-31"
+        "updated_at": "2026-11-09"
     },
     {
         "name": "random3",
@@ -3866,18 +3960,6 @@
         "updated_at": "2026-01-18"
     },
     {
-        "name": "rusty-poison",
-        "url": "https://github.com/RustyDaemon/rusty-poison",
-        "stargazers_count": 0,
-        "forks_count": 1,
-        "tags": [
-            "blog",
-            "dark",
-            "personal"
-        ],
-        "updated_at": "2026-10-24"
-    },
-    {
         "name": "shizuka",
         "url": "https://github.com/carmelolg/shizuka",
         "stargazers_count": 0,
@@ -3888,21 +3970,5 @@
             "personal"
         ],
         "updated_at": "2026-09-02"
-    },
-    {
-        "name": "techly",
-        "url": "https://github.com/m1rm/techly",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "tags": [
-            "archive",
-            "blog",
-            "dark mode",
-            "light mode",
-            "minimal",
-            "newsletter",
-            "personal"
-        ],
-        "updated_at": "2026-10-17"
     }
 ]
